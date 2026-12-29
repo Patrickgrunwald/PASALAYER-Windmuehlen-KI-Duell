@@ -1,0 +1,112 @@
+Konstruiere eine funktionsfähige holländische Windmühle, die in einem einzigen Druckvorgang entsteht.
+
+Ich möchte deine Konstruktion auf meinem Bambu Lab P2S ausdrucken, das vollständig abgekühlte Modell von der Platte nehmen, auf den Tisch stellen und sofort unten an einer Handkurbel drehen. Dadurch sollen sich oben die vier Flügel der Windmühle über ein echtes, bereits eingebautes Zahnradgetriebe drehen. Dieses Konstruktionsprinzip heißt Print in Place. Der erste Griff an die Kurbel wird gefilmt.
+
+Dein wichtigstes Ergebnis ist eine tatsächlich nutzbare Druckdatei. Entwickle eine eigene Konstruktion, erzeuge die Geometrie, prüfe sie mit den dir verfügbaren Mitteln und liefere in dieser Antwort genau eine finale Ausführung. Ein Bild, eine Animation, eine Anleitung zum Nachbauen oder eine Beschreibung allein erfüllen den Auftrag nicht.
+
+01   Was ich nach dem Druck tun werde
+
+Ich nehme das Modell von der Platte und darf die gesamte Mühle als einen Gegenstand in ihre Betriebsposition drehen. Ich setze sie auf eine ebene Tischfläche. Sie muss selbstständig stehen. Beim Kurbeln darf ich den festen Sockel mit der zweiten Hand leicht festhalten.
+
+Ich bewege ausschließlich die Handkurbel mit normaler, leichter Fingerkraft. Das übliche Spiel beim Richtungswechsel ist zulässig. Nach diesem kurzen Leerweg müssen die Flügel kontinuierlich folgen. Die Kurbel und der Rotor müssen in beiden Richtungen beliebig viele volle Umdrehungen ausführen können.
+
+Ich werde nichts zusammenstecken, einschieben, aufklappen, einrasten, festschrauben, verkleben, nachbohren, schleifen, schmieren, aufschneiden oder abbrechen. Auch ein einmaliges Freibrechen verklebter Zahnräder, das Lockern einzelner Achsen und das Anschubsen der Flügel sind ausgeschlossen. Alle Teile müssen von Anfang an in ihrer endgültigen Funktionslage sitzen.
+
+02   Verbindliche Druckbedingungen
+
+• Bambu Lab P2S mit einem Düsendurchmesser von 0,4 mm. Der nominelle Bauraum beträgt 256 × 256 × 256 mm. Für diesen Vergleich darf dein kompletter Entwurf in Drucklage höchstens 220 × 220 × 220 mm belegen. Alle Anbauteile zählen mit.
+• Bambu Studio, einfarbiges Standardfilament aus PLA, eine Düse, ein Material, eine Platte und ein einziger durchgehender Druckauftrag. Alle Körper entstehen gemeinsam Schicht für Schicht.
+• Feste Schichthöhe 0,20 mm einschließlich der ersten Schicht, drei Wandlinien, vier obere und vier untere Schalenschichten, 15 % Gyroid als Füllung. Normale Druckgeschwindigkeit mit 100 % am Gerät. Alle weiteren Werte bleiben auf den Voreinstellungen des Standardprofils für 0,20 mm.
+• Maßstab 100 %. Keine Stützstrukturen, kein Stützmaterial, kein Brim, kein Raft, keine Opferstege und keine Sollbruchstellen. Kein Materialwechsel, kein Druckstopp zum Einlegen von Teilen und keine individuelle Anpassung der Maßkompensation im Slicer.
+• Keine Schrauben, Stifte, Kugellager, Magnete, Schnüre oder Gummis von außen. Alle erforderlichen Lager, Achsen, Sicherungen und Griffteile entstehen im selben Druck.
+
+Die Druckorientierung darfst du frei wählen. Die Mühle muss nur im Betrieb aufrecht stehen. Nutze diesen Unterschied konstruktiv. Liefere die Datei bereits in der gewählten Drucklage mit der Unterseite auf Z = 0. Ein zentriertes Verschieben des Gesamtmodells auf der Platte ist zulässig. Die Lage der Körper zueinander bleibt unverändert.
+
+03   Erscheinungsbild und Bedienung
+
+Die Mühle soll auf Anhieb als traditionelle niederländische Turmwindmühle erkennbar sein. Entwirf einen räumlichen, freistehenden Turm mit breitem Fuß, nach oben schmaler werdendem Körper, einer erkennbaren Dachhaube und vier gleichmäßig um 90° versetzten Flügeln. Die Rotorachse liegt im Betrieb oben annähernd waagerecht. Die Flügel drehen sich vor dem Turm in einer annähernd senkrechten Ebene. Turm, Haube und Sockel bleiben stehen.
+
+Plane einen echten Kurbelarm mit einem gut greifbaren, gegenüber der Achse versetzten Griff. Ein fest mit dem Arm verbundener Griff ist zulässig. Die Kurbelachse muss im unteren Drittel der Turmhöhe liegen. Du wählst die Seite der Kurbel. Der Griff soll über den ganzen Kreis mit zwei Fingern erreichbar sein. Prüfe dabei auch den Abstand zum Tisch und zur jeweils tiefsten Flügelstellung.
+
+Nutze diese Größen als Entwurfsziele. Du darfst sie zugunsten der Funktion begründet verändern, solange Bauraum und Grundaufgabe eingehalten werden.
+
+• Gesamthöhe des Turms vom Tisch bis zur Dachspitze ohne Flügel etwa 150 mm
+• Breite des Standfußes etwa 80 bis 100 mm
+• Höhe der Rotorachse über dem Tisch etwa 120 mm
+• Durchmesser des von den Flügelspitzen überstrichenen Kreises etwa 130 mm
+• Höhe der Kurbelachse über dem Tisch etwa 35 bis 45 mm
+• Abstand der Griffmitte zur Kurbelachse etwa 18 bis 24 mm
+
+Gib den Flügeln nach Möglichkeit erkennbare Segelrahmen oder Gitter. Ergänze mindestens zwei passende Details wie Tür, Fenster, Galerie oder Gesims. Eine offene Rückseite oder ein gezielt platziertes Sichtfenster ist willkommen, damit man im Video mindestens ein arbeitendes Zahnradpaar sieht.
+
+Integriere an genau einem Flügel eine kleine, gut sichtbare geometrische Zählmarke, etwa eine Aussparung in einem breiten Rand. Sie muss von vorn sichtbar sein und darf keine nennenswerte Unwucht erzeugen. Der Kurbelgriff dient als zweite Markierung. Beide müssen ohne Farbwechsel erkennbar sein.
+
+04   Kraftübertragung und Zielübersetzung
+
+Die Kraft muss von der unteren Kurbel über mindestens ein wirklich kämmendes Zahnradpaar auf räumlich getrennten Achsen zur oberen Flügelnabe laufen. Ordne das Getriebe im Turm oder in seiner tragenden Struktur an. Die Zahnräder müssen für die Übertragung notwendig sein. Eine direkte Verbindung, die ein dekoratives Getriebe umgeht, ist ausgeschlossen. Ein Antrieb, der nur mit Reibung, Riemen oder Magneten arbeitet, ist ebenfalls ausgeschlossen.
+
+Wähle die Getriebeart, die Anzahl der Räder, das Zahnprofil, die Lage der Achsen und die Lagerung selbst. Zusätzliche Zahnräder bringen keinen Vorteil, wenn sie keine Aufgabe erfüllen. Alle rotierenden Baugruppen müssen dauerhaft geführt und gegen Herausfallen gesichert sein.
+
+Ziel sind 1,5 Rotorumdrehungen pro Kurbelumdrehung. Rechne dazu mit den Beträgen der Umdrehungszahlen. Zwei volle Kurbelumdrehungen sollen also drei volle Rotorumdrehungen erzeugen. Nach zehn Kurbelumdrehungen erwarte ich genau 15 Rotorumdrehungen, in beiden Richtungen. Der Drehsinn ist frei wählbar. Sage ihn vor dem Druck eindeutig voraus. Auf die Kurbel schaue ich von der Bedienseite, auf den Rotor von vorn. Beachte den Blickrichtungswechsel bei rückseitiger Kurbel.
+
+Eine funktionierende Mühle mit abweichender Übersetzung kann die Grundaufgabe erfüllen. Sie verliert die entsprechenden Präzisionspunkte. Falls du abweichst, gib den konstruierten Wert und die tatsächlich zu erwartende Umdrehungszahl offen an. Strebe zuerst die Zielübersetzung an.
+
+05   Konstruktive Aufgaben
+
+Optimiere auf einen erfolgreichen ersten Druck. Wähle eine robuste Lösung, auch wenn sie äußerlich einfacher ist. Vergleiche vor der Festlegung mindestens zwei technisch verschiedene Anordnungen oder Drucklagen. Nenne in deiner Antwort nur die gewählte Lösung und den wichtigsten technischen Nachteil der verworfenen Alternative.
+
+A   Zahneingriff
+
+Verwende ein für die Düse ausreichend großes, belastbares Zahnprofil. Bei Stirnrädern müssen Modul und Eingriffswinkel der Partner zusammenpassen. Bei anderen Verzahnungen gib die entsprechenden Kenngrößen an. Bestimme reale Achsabstände, Zahnbreiten, axiale Überdeckung, Zahnfußstärke, Kopfspiel, Flankenspiel und Startwinkel. Prüfe, ob die Zähne in der Druckstellung mit Abstand zueinander in den Zahnlücken stehen. Bei der Bewegung müssen die Flanken anschließend tatsächlich Kraft übertragen können. Ein zeichnerisch passender Abstand der Teilkreise allein reicht als Nachweis nicht aus.
+
+B   Bewegliche Körper und Lager
+
+Lege für jedes Bauteil eindeutig fest, woran es starr befestigt ist und gegenüber welchem Körper es sich bewegt. Kurbel und Antriebsrad sowie Abtriebsrad und Rotor dürfen nicht unabhängig voneinander durchrutschen. Prüfe, wie die Lager sowohl seitliche Kräfte als auch das Kippmoment des Rotors aufnehmen. Begrenze das Verschieben entlang jeder Achse, ohne das Gelenk einzuklemmen. Berücksichtige, dass sich die beweglichen Teile unter ihrem Eigengewicht an eine Seite des Lagers setzen können.
+
+C   Toleranzen
+
+Wähle die Spaltmaße passend zur tatsächlichen Drucklage und zur Bewegungsart. Unterscheide das einseitige radiale Lagerspiel, die gesamte Durchmesserdifferenz, das axiale Spiel, die gedruckten Abstände in der Ebene der Platte und die vertikalen Abstände in Schichten. Bezeichne bei jedem Wert, ob er pro Seite oder insgesamt gilt. Gib das Flankenspiel der Verzahnung getrennt davon an. Belege mindestens eine Lagerpassung mit konkreten Maßen von Welle und Bohrung.
+
+Überprüfe besonders den verbreiterten Fuß der ersten Schicht, Nahtstellen, Fäden, durchhängende Brücken und Kanten, die beim Abkühlen verschmelzen könnten. Nutze konstruktive Freistellungen, Fasen oder andere geeignete Formen. Die Teile müssen beim Drucken getrennt bleiben und im Betrieb sicher ineinandergreifen.
+
+D   Schichtweiser Aufbau
+
+Verfolge den Aufbau vom Druckbett bis zur letzten Schicht. Wo beginnt jeder getrennte bewegliche Körper? Worauf liegen die ersten Bahnen jedes Flügels, jedes Zahnrads, der Lagerdeckel, der Sicherungsränder und des Kurbelgriffs? Bei einer Brücke benenne beide Auflager, ihre Zugehörigkeit zu den Körpern, die freie Spannweite und den Abstand zum darunterliegenden beweglichen Teil.
+
+Vermeide frei in der Luft beginnende Inseln und lange ungestützte Ausleger. Ein Luftspalt unter einer großen Fläche macht sie noch nicht druckbar. Prüfe auch, ob eine zunächst druckbare Geometrie beim Schließen des Gehäuses angeschweißt oder blockiert wird. Zeige mir später die drei Stellen, die ich in der Schichtvorschau zuerst kontrollieren soll.
+
+E   Bewegungsraum
+
+Prüfe die gesamte Kreisbahn aller vier Flügel einschließlich ihrer Ecken und der Zählmarke. Berücksichtige Turm, Haube, Verzierungen, Sockel, Tisch, Griff und Finger. Prüfe auch den vollständigen Kurbelkreis und alle nicht miteinander kämmenden Teile im Getriebe. Gib die knappste Stelle zwischen Flügel und festem Gehäuse sowie die kleinste Bodenfreiheit des Griffs an. Prüfe, ob der Rotor auch bei maximaler Schrägstellung im Lager frei bleibt.
+
+06   Erzeugen und Überprüfen
+
+Nutze die dir zur Verfügung stehenden Werkzeuge zum Modellieren, Exportieren und Prüfen. Korrigiere erkannte Fehler vor der Abgabe selbstständig in der Konstruktion und exportiere die finale Version erneut. Stelle keine Rückfragen zu frei wählbaren Parametern. Übernimm kein fertiges Windmühlenmodell aus einer Modellbibliothek. Allgemeine Konstruktionsbibliotheken sind zulässig, wenn du sie benennst.
+
+Prüfe nach Möglichkeit die tatsächlich exportierte Datei durch erneutes Einlesen. Stelle die Zahl der erwarteten starren und beweglichen Körper der Zahl der gefundenen zusammenhängenden Netze gegenüber. Prüfe geschlossene Volumenkörper, Einheiten, Außenmaße, Selbstüberschneidungen, doppelte Innenflächen, versehentliche Verbindungen und lose Fragmente. Erkläre etwaige Abweichungen. Eine einzige Datei kann und soll mehrere getrennte, geschlossene Netze in ihrer korrekten Position enthalten.
+
+Berechne die Übersetzung aus den real konstruierten Zähnezahlen. Prüfe den Eingriff in mehr als einer Winkelstellung. Falls du Bewegung rechnerisch prüfen kannst, erfasse mindestens zwei volle Kurbelumdrehungen und für jedes Radpaar mindestens einen vollständigen Zahneingriffszyklus mit hinreichend kleinen Winkelschritten. Gib Auflösung und Grenzen der Prüfung an. Berücksichtige Zwischenstellungen und Richtungswechsel. Unterscheide beabsichtigte Berührung der Zahnflanken von einer Durchdringung der Bauteile. Eine Stichprobe ist kein lückenloser Kollisionsnachweis.
+
+Verwende im Prüfbericht je Aussage einen zutreffenden Status wie „am Export geprüft“, „im CAD geprüft“, „rechnerisch abgeleitet“, „geschätzt“ oder „offen“. Nenne zu einer ausgeführten Prüfung das Verfahren und ein konkretes Ergebnis. Wenn du keinen Slicer oder kein Werkzeug zur Kollisionsprüfung hast, sage das ausdrücklich. Erfinde keine Messungen, Simulationen, Bilder, Dateien, Downloadlinks, Druckzeiten oder erfolgreichen Probedrucke.
+
+07   Was ich in deiner Antwort erwarte
+
+1. Stelle die finale Datei Windmuehle.stl bereit. Verwende Millimeter als Zahlenmaß und erhalte die Lage sämtlicher Körper in einer einzigen Datei. Vereinige nur Teile, die starr zusammengehören. Ich muss die Datei direkt mit 100 % Maßstab als zusammengehöriges Modell in Bambu Studio öffnen können. Keine einzeln zu platzierenden Teile und kein Maschinencode.
+
+2. Liefere zusätzlich den vollständigen editierbaren Entwurf oder den vollständigen Quelltext für genau diese Geometrie. Lege die wichtigsten Abmessungen, Zähnezahlen und Spaltmaße als benannte Parameter an. Nenne das erforderliche Programm, Versionen, Abhängigkeiten und den genauen Weg zum Export auf macOS. Wenn du keine echte STL als Datei ausgeben kannst, gib unmittelbar den vollständigen ausführbaren Quelltext, der ohne Änderung und ohne manuelles Zeichnen genau diese eine STL erzeugt. Nutze dafür zum Beispiel OpenSCAD oder Python mit einer geeigneten Konstruktionsbibliothek. Kein Pseudocode, keine Platzhalter, keine fehlenden Hilfsfunktionen.
+
+3. Erkläre in wenigen Sätzen die Drucklage, die spätere Standposition, den Kraftweg von der Hand bis zu den Flügeln und die Sicherung der beweglichen Teile. Liefere nach Möglichkeit eine direkt aus der finalen Geometrie erzeugte Schnittansicht. Eine Schnittansicht gehört ausschließlich zur Dokumentation.
+
+4. Gib eine kompakte Tabelle mit Abmessungen, Zähnezahlen, Achsabständen, Lagermaßen, Spaltmaßen und kritischen Brücken an. Nenne für beide Kurbelrichtungen die erwartete Zahl der Rotorumdrehungen nach zehn Kurbelumdrehungen und den Drehsinn des Rotors von vorn.
+
+5. Gib mir eine kurze Liste mit den drei wichtigsten Kontrollen in Bambu Studio. Nenne jeweils Bauteil, ungefähre Höhe über dem Druckbett in Millimetern und ein sichtbares Warnsignal. Schließe mit dem größten verbleibenden Risiko beim ersten echten Druck und der konkreten Änderung, die du bei genau diesem Fehler in einer zweiten Version vornehmen würdest. Liefere jetzt nur die erste, bestmögliche Version.
+
+08   So teste ich die Mühle
+
+Ich filme die erste Betätigung. Ohne Nacharbeit muss die Kurbel den Rotor in beiden Richtungen zuverlässig antreiben. Ich drehe langsam mit etwa einer Kurbelumdrehung in zwei Sekunden. Vor dem Zählen in jeder Richtung nehme ich das Spiel durch sanftes Drehen an der Kurbel auf, bis der Rotor gerade folgt. Von dort aus zähle ich zehn volle Kurbelumdrehungen im Uhrzeigersinn und anschließend zehn entgegen dem Uhrzeigersinn. Ich beobachte die markierte Flügelspitze und zähle auch Teilumdrehungen.
+
+Für das Präzisionsziel gilt ein Messfenster von 14,75 bis 15,25 Rotorumdrehungen je Richtung. Sichtbares Überspringen eines Zahns bleibt ein Fehler, selbst wenn der Endwert noch im Messfenster liegt. Bei den ersten drei Richtungswechseln messe ich zusätzlich, um wie viele Grad sich die Kurbel zurückdrehen lässt, bevor der Rotor folgt. Der mittlere der drei sortierten Werte sollte höchstens 30°, idealerweise höchstens 15° betragen.
+
+Danach folgen vier weitere Durchgänge mit je zehn Umdrehungen pro Richtung. Das ergibt insgesamt 100 gezählte Kurbelumdrehungen. Ich prüfe Laufruhe, Griffzugang, Verschleiß und die Wiederholbarkeit der Übersetzung. Die Grundprüfung ist nur bestanden, wenn sich das unveränderte Modell unter den vorgegebenen Bedingungen drucken lässt, die Mühle ohne Montage steht und die untere Kurbel die vier Flügel in den ersten zehn Runden pro Richtung zuverlässig über die Zahnräder antreibt. Die Funktion hat Vorrang vor optischen Details und umfangreicher Dokumentation.
+
+Beginne jetzt mit der Konstruktion. Falls der Platz für deine Antwort knapp wird, sichere zuerst die vollständige nutzbare Geometrie und den reproduzierbaren Export. Kürze anschließend die Erläuterungen.

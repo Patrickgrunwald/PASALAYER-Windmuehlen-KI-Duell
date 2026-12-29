@@ -9,7 +9,7 @@
 | ChatGPT (türkis) | [STL herunterladen](ChatGPT/gpt_Windmuehle.stl) | [Python](ChatGPT/gpt_Windmuehle.py) |
 | Claude (pink) | [STL herunterladen](Claude/claud_Windmuehle.stl) | [Python](Claude/claude_windmuehle.py) |
 
-**[Vollständiger Prüfbericht als PDF](Pruefbogen/PASALAYER_Windmuehlen_Pruefbogen_FINAL_V4.pdf)** · [Alle Fotos](Bilder/)
+**[Vollständiger Prüfbericht als PDF](Pruefbogen/PASALAYER_Windmuehlen_Pruefbogen_FINAL_V4.pdf)** · [Alle Fotos](Bilder/) · [Vollständiger Original-Prompt (TXT)](Windmuehle_Prompt.txt)
 
 | ChatGPT – türkis | Claude – pink |
 | --- | --- |
